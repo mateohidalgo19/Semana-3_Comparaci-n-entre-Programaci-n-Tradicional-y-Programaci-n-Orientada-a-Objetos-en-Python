@@ -1,1 +1,0 @@
-# Semana-3_Comparaci-n-entre-Programaci-n-Tradicional-y-Programaci-n-Orientada-a-Objetos-en-Python
